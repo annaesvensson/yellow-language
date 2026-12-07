@@ -10,9 +10,9 @@
 
 ## Hur man gör en översättning
 
-När du installerar en webbplats hälsas du med ett hej och ser ett urval av språk. För närvarande finns det cirka 20 språk tillgängliga. Du kan [översätta engelska språkfilen](https://raw.githubusercontent.com/annaesvensson/yellow-english/refs/heads/main/english.php) om ditt språk saknas. Den engelska språkfilen visar vilka textrader och textfragment som finns tillgängliga och behöver översättas. Gjorde du en ny översättning? [Skapa ett nytt tillägg](https://github.com/annaesvensson/yellow-maintain/tree/main/readme-sv.md).
+När du installerar en webbplats hälsas du med ett hej och ser ett urval av språk. För närvarande finns det cirka 20 språk tillgängliga. Du kan [översätta engelska språkfilen](https://raw.githubusercontent.com/annaesvensson/yellow-english/refs/heads/main/english.php) om ditt språk saknas. Den engelska språkfilen visar vilka textrader och textfragment som finns tillgängliga och behöver översättas. Gjorde du en ny översättning? [Gör ett nytt tillägg](https://github.com/annaesvensson/yellow-maintain/tree/main/readme-sv.md).
 
-Observera att repository `annaesvensson/yellow-language` inte längre underhålls och informationen kan vara föråldrad. ⚠️
+Observera att översättningar i detta repository inte längre underhålls och kan vara föråldrade. ⚠️
 
 ## Hur man förbättrar en översättning
 
