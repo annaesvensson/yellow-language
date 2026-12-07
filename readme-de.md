@@ -1,6 +1,6 @@
 # Language 1.0.5
 
-Übersetzungen für deine Webseite. Entwickelt von Anna Svensson.
+Übersetzungen für deine Webseite. Erweiterung für Yellow. Entwickelt von Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto" /></p>
 
@@ -12,7 +12,7 @@
 
 Bei der Installation einer Webseite wirst du mit einem Hallo begrüßt und siehst eine Auswahl von Sprachen. Derzeit sind etwa 20 Sprachen verfügbar. Du kannst die [englische Sprachdatei übersetzen](https://raw.githubusercontent.com/annaesvensson/yellow-english/refs/heads/main/english.php) falls deine Sprache fehlt. Die englische Sprachdatei zeigt dir welche Textzeilen und Textbausteine vorhanden sind und übersetzt werden müssen. Hast du eine neue Übersetzung erstellt? [Erstelle eine neue Erweiterung](https://github.com/annaesvensson/yellow-maintain/tree/main/readme-de.md).
 
-Bitte beachte, Übersetzungen in diesem Repository werden nicht mehr gepflegt und sind möglicherweise veraltet. ⚠️
+Bitte beachte, die Übersetzungen in diesem Repository werden nicht mehr gepflegt und sind möglicherweise veraltet. ⚠️
 
 ## Wie man eine Übersetzung verbessert
 
