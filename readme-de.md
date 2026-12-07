@@ -10,14 +10,14 @@
 
 ## Wie man eine Übersetzung erstellt
 
-Bei der Installation einer Webseite wirst du mit einem Hallo begrüßt und siehst eine Auswahl von Sprachen. Derzeit sind [etwa 20 Sprachen](https://github.com/annaesvensson/yellow-language/tree/main/translations) verfügbar. Du kannst die [englische Sprachdatei übersetzen](https://raw.githubusercontent.com/annaesvensson/yellow-language/refs/heads/main/translations/english/english.php) falls deine Sprache fehlt. Die englische Sprachdatei zeigt dir welche Textzeilen und Textbausteine vorhanden sind und übersetzt werden müssen. Der verantwortliche Entwickler kümmert sich um alles weitere. Hast du eine neue Übersetzung erstellt? Mache ein Fork vom Repository `annaesvensson/yellow-language` und sende einen Pull-Request an den Entwickler.
+Bei der Installation einer Webseite wirst du mit einem Hallo begrüßt und siehst eine Auswahl von Sprachen. Derzeit sind etwa 20 Sprachen verfügbar. Du kannst die [englische Sprachdatei übersetzen](https://raw.githubusercontent.com/annaesvensson/yellow-english/refs/heads/main/english.php) falls deine Sprache fehlt. Die englische Sprachdatei zeigt dir welche Textzeilen und Textbausteine vorhanden sind und übersetzt werden müssen. Hast du eine neue Übersetzung erstellt? [Erstelle eine neue Erweiterung](https://github.com/annaesvensson/yellow-maintain/tree/main/readme-de.md).
+
+Bitte beachte, das Repository `annaesvensson/languages` wird nicht mehr gepflegt und die Informationen sind möglicherweise veraltet. ⚠️
 
 ## Wie man eine Übersetzung verbessert
 
-Du kannst Übersetzungen verbessern falls etwas nicht stimmt oder fehlt. Die installierten Sprachen befinden sich im `system/workers`-Verzeichnis. Manchmal enthalten sie Textzeilen in englischer Sprache, die nicht übersetzt wurden. Deshalb ist es gut, von Zeit zu Zeit nachzusehen, ob alles in Ordnung ist. Hast du eine Übersetzung verbessert? Mache ein Fork vom Repository `annaesvensson/yellow-language` und sende einen Pull-Request an den Entwickler.
+Du kannst Übersetzungen verbessern falls etwas nicht stimmt oder fehlt. Die installierten Sprachen befinden sich im `system/workers`-Verzeichnis. Manchmal enthalten sie Textzeilen in englischer Sprache, die nicht übersetzt wurden. Deshalb ist es gut, von Zeit zu Zeit nachzusehen, ob alles in Ordnung ist. Hast du eine Übersetzung verbessert? Mache ein Fork vom entsprechenden Repository und sende einen Pull-Request an den Entwickler.
 
 ## Danksagung
 
 Diese Erweiterung enthält Beiträge von Ádám Tuba, Al Garcia, Andreu Ferrer, Anna Svensson, Сергей Ворон, David Fehrmann, David Garcia, Emma Svensson, Giovanni Salmeri, Hyson Lee, Juh Nibreh, Mark Seuffert, Osman Kars, Paweł Klockiewicz, Per Arne Solvik, Quen-Quen Potter, Robin Vannieuwenhuijse, Tomonori Ikeda, Ufo Vyhuleny, Yuhko Senuma. Danke für die gute Arbeit.
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).

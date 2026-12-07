@@ -10,14 +10,14 @@ Translations for your website. Developed by Anna Svensson.
 
 ## How to make a translation
 
-When you install a website you are greeted with a hello and see a selection of languages. At the moment there are [about 20 languages](https://github.com/annaesvensson/yellow-language/tree/main/translations) available. You can [translate the English language file](https://raw.githubusercontent.com/annaesvensson/yellow-language/refs/heads/main/translations/english/english.php) if your language is missing. The English language file will show you which text lines and text fragments are available and need to be translated. The responsible developer takes care of everything else. Did you make a new translation? Fork the repository `annaesvensson/yellow-language` and send a pull request to the developer.
+When you install a website you are greeted with a hello and see a selection of languages. At the moment there are about 20 languages available. You can [translate the English language file](https://raw.githubusercontent.com/annaesvensson/yellow-english/refs/heads/main/english.php) if your language is missing. The English language file will show you which text lines and text fragments are available and need to be translated. Did you make a new translation? [Make a new extension](https://github.com/annaesvensson/yellow-maintain).
+
+Please note the repository `annaesvensson/yellow-language` is no longer maintained and the information may be outdated. ⚠️
 
 ## How to improve a translation
 
-You can improve translations if something is wrong or missing. The installed languages are stored in your `system/workers` folder. Sometimes they contain text lines in English, which have not been translated. That's why it's good to check from time to time that everything looks okay. Did you improve a translation? Fork the repository `annaesvensson/yellow-language` and send a pull request to the developer.
+You can improve translations if something is wrong or missing. The installed languages are stored in your `system/workers` folder. Sometimes they contain text lines in English, which have not been translated. That's why it's good to check from time to time that everything looks okay. Did you improve a translation? Fork the relevant repository and send a pull request to the developer.
 
 ## Acknowledgements
 
 This extension includes contributions by Ádám Tuba, Al Garcia, Andreu Ferrer, Anna Svensson, Сергей Ворон, David Fehrmann, David Garcia, Emma Svensson, Giovanni Salmeri, Hyson Lee, Juh Nibreh, Mark Seuffert, Osman Kars, Paweł Klockiewicz, Per Arne Solvik, Quen-Quen Potter, Robin Vannieuwenhuijse, Tomonori Ikeda, Ufo Vyhuleny, Yuhko Senuma. Thank you for the good work.
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).
