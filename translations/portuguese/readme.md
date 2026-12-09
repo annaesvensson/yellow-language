@@ -14,6 +14,8 @@ Todas as configurações de idiomas são armazenadas no arquivo `system/extensio
 
 O idioma padrão é definido no arquivo `system/extensions/yellow-system.ini`. Um idioma diferente pode ser definido nas [configurações da página](https://github.com/annaesvensson/yellow-core#settings-page) na parte superior de cada página, por exemplo `Language: pt`. [Saiba mais sobre idiomas](https://github.com/annaesvensson/yellow-core#how-to-customise-languages).
 
+Please note the translations in this repository are no longer maintained and may be outdated. ⚠️
+
 ## Agradecimentos
 
 Esta extensão inclui contribuições de Al Garcia, Quen-Quen Potter. Obrigado pelo bom trabalho.

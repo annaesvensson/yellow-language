@@ -14,6 +14,8 @@ Az összes nyelvi beállítás a `system/extensions/yellow-language.ini` fájlba
 
 Az alapértelmezett nyelvet a `system/extensions/yellow-system.ini` fájl határozza meg. Az egyes oldalak tetején található [oldalbeállítások](https://github.com/annaesvensson/yellow-core#settings-page) között más nyelv definiálható, például `Language: hu`. [További információ a nyelvekről](https://github.com/annaesvensson/yellow-core#how-to-customise-languages).
 
+Please note the translations in this repository are no longer maintained and may be outdated. ⚠️
+
 ## Köszönet
 
 Ez a kiegészítő Ádám Tuba hozzájárulásait tartalmazza. Köszönöm a jó munkát.

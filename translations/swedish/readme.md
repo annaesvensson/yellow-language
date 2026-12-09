@@ -14,6 +14,8 @@ Alla språkinställningar lagras i filen `system/extensions/yellow-language.ini`
 
 Standardspråket definieras i filen `system/extensions/yellow-system.ini`. Ett annat språk kan definieras i [sidinställningarna](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#inställningar-page) högst upp på varje sida, till exempel `Language: sv`. [Läs mer om språk](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#hur-man-anpassar-språk).
 
+Observera att översättningarna i detta repository inte längre underhålls och kan vara föråldrade. ⚠️
+
 ## Tack
 
 Detta tillägg innehåller bidrag från Emma Svensson. Tack för ett bra jobb.

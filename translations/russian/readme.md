@@ -14,6 +14,8 @@
 
 Язык по умолчанию определяется в файле `system/extensions/yellow-system.ini`. Другой язык можно определить в [настройках страницы](https://github.com/annaesvensson/yellow-core#settings-page) в верхней части каждой страницы, например `Language: ru`. [Подробнее о языках](https://github.com/annaesvensson/yellow-core#how-to-customise-languages).
 
+Please note the translations in this repository are no longer maintained and may be outdated. ⚠️
+
 ## Благодарности
 
 В этом расширении использованы материалы от Сергей Ворон. Спасибо за работу, всё было не так уж плохо.

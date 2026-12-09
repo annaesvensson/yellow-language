@@ -14,6 +14,8 @@ Všetky nastavenia jazykov sú uložené v súbore `system/extensions/yellow-lan
 
 Predvolený jazyk je definovaný v súbore `system/extensions/yellow-system.ini`. Iný jazyk možno definovať v [nastaveniach stránky](https://github.com/annaesvensson/yellow-core#settings-page) v hornej časti každej stránky, napríklad `Language: sk`. [Ďalšie informácie o jazykoch](https://github.com/annaesvensson/yellow-core#how-to-customise-languages).
 
+Please note the translations in this repository are no longer maintained and may be outdated. ⚠️
+
 ## Poďakovania
 
 Toto rozšírenie obsahuje príspevky od Ádám Tuba. Ďakujem za dobrú prácu.

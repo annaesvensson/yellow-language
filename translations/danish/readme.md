@@ -14,6 +14,8 @@ Alle sprogindstillinger er gemt i filen `system/extensions/yellow-language.ini`.
 
 Standardsproget er defineret i filen `system/extensions/yellow-system.ini`. Et andet sprog kan defineres i [sideindstillinger](https://github.com/annaesvensson/yellow-core#settings-page) øverst på hver side, for eksempel `Language: da`. [Få mere at vide om sprog](https://github.com/annaesvensson/yellow-core#how-to-customise-languages).
 
+Please note the translations in this repository are no longer maintained and may be outdated. ⚠️
+
 ## Tak
 
 Denne udvidelse indeholder bidrag fra David Garcia. Tak for det gode arbejde.

@@ -14,6 +14,8 @@ Wszystkie ustawienia językowe są przechowywane w pliku `system/extensions/yell
 
 Język domyślny jest zdefiniowany w pliku `system/extensions/yellow-system.ini`. Inny język można zdefiniować w [ustawieniach strony](https://github.com/annaesvensson/yellow-core#settings-page) u góry każdej strony, na przykład `Language: pl`. [Dowiedz się więcej o językach](https://github.com/annaesvensson/yellow-core#how-to-customise-languages).
 
+Please note the translations in this repository are no longer maintained and may be outdated. ⚠️
+
 ## Podziękowania
 
 To rozszerzenie zawiera materiały autorstwa Paweł Klockiewicz, Kanbeq. Dziękuję za dobrą robotę.

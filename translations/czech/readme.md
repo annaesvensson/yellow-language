@@ -14,6 +14,8 @@ Všechna nastavení jazyků jsou uložena v souboru `system/extensions/yellow-la
 
 Výchozí jazyk je definován v souboru `system/extensions/yellow-system.ini`. V [nastavení stránky](https://github.com/annaesvensson/yellow-core#settings-page) v horní části každé stránky lze definovat jiný jazyk, například `Language: cs`. [Další informace o jazycích](https://github.com/annaesvensson/yellow-core#how-to-customise-languages).
 
+Please note the translations in this repository are no longer maintained and may be outdated. ⚠️
+
 ## Poděkování
 
 Toto rozšíření obsahuje příspěvky od Ufo Vyhuleny. Děkuji za dobrou práci.

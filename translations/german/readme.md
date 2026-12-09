@@ -14,6 +14,8 @@ Alle Spracheinstellungen sind in der Datei `system/extensions/yellow-language.in
 
 Die Standardsprache wird in der Datei `system/extensions/yellow-system.ini` festgelegt. Eine andere Sprache lässt sich in den [Seiteneinstellungen](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#einstellungen-seite) ganz oben auf jeder Seite festlegen, zum Beispiel `Language: de`. [Weitere Informationen zu Sprachen](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#wie-man-sprachen-anpasst).
 
+Bitte beachte, die Übersetzungen in diesem Repository werden nicht mehr gepflegt und sind möglicherweise veraltet. ⚠️
+
 ## Danksagung
 
 Diese Erweiterung enthält Beiträge von David Fehrmann. Danke für die gute Arbeit.

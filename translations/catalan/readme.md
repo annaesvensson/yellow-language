@@ -14,6 +14,8 @@ Totes les configuracions d'idiomes s'emmagatzemen al fitxer `system/extensions/y
 
 L'idioma predeterminat es defineix al fitxer `system/extensions/yellow-system.ini`. També pot definir un idioma diferent a la [configuració de la pàgina](https://github.com/annaesvensson/yellow-core#settings-page) a la part superior de cada pàgina, per exemple `Language: ca`. [Més informació sobre idiomes](https://github.com/annaesvensson/yellow-core#how-to-customise-languages).
 
+Please note the translations in this repository are no longer maintained and may be outdated. ⚠️
+
 ## Agraïments
 
 Aquesta extensió inclou contribucions de Andreu Ferrer. Gràcies per la bona feina.

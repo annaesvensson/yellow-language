@@ -14,6 +14,8 @@
 
 默认语言在文件 `system/extensions/yellow-system.ini` 中定义。 可以在每个页面顶部的 [页面设置](https://github.com/annaesvensson/yellow-core#settings-page) 中定义不同的语言，例如 `Language: zh`。 [了解有关语言的更多信息](https://github.com/annaesvensson/yellow-core#how-to-customise-languages)。
 
+Please note the translations in this repository are no longer maintained and may be outdated. ⚠️
+
 ## 致谢
 
 本扩展包含 Hyson Lee 的贡献。谢谢你们的好工作。

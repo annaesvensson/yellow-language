@@ -14,6 +14,8 @@ Tüm dil ayarları `system/extensions/yellow-language.ini` dosyasında saklanır
 
 Varsayılan dil, `system/extensions/yellow-system.ini` dosyasında tanımlanmıştır. Her sayfanın üst kısmındaki [sayfa ayarlarında](https://github.com/annaesvensson/yellow-core#settings-page) farklı bir dil tanımlanabilir, örneğin `Language: tr`. [Diller hakkında daha fazla bilgi edinin](https://github.com/annaesvensson/yellow-core#how-to-customise-languages).
 
+Please note the translations in this repository are no longer maintained and may be outdated. ⚠️
+
 ## Teşekkürler
 
 Bu eklenti, Osman Kars'nin katkılarını içermektedir. İyi iş için teşekkürler.
