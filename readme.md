@@ -10,7 +10,7 @@ Translations for your website. Extension for Yellow. Developed by Anna Svensson.
 
 ## How to make a translation
 
-When you install a website you are greeted with a hello and see a selection of languages. At the moment there are about 20 languages available. You can [translate the English language file](https://raw.githubusercontent.com/annaesvensson/yellow-english/refs/heads/main/english.php) if your language is missing. The English language file will show you which text lines and text fragments are available and need to be translated. Did you make a new translation? [Make a new extension](https://github.com/annaesvensson/yellow-maintain).
+When you install a website you are greeted with a hello and see a selection of languages. Previously there were about 20 languages available. You can [translate the English language file](https://raw.githubusercontent.com/annaesvensson/yellow-english/refs/heads/main/english.php) if your language is missing. The English language file will show you which text lines and text fragments are available and need to be translated. Did you make a new translation? [Make a new extension](https://github.com/annaesvensson/yellow-maintain).
 
 Please note the translations in this repository are no longer maintained and may be outdated. ⚠️
 
