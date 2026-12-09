@@ -1,6 +1,6 @@
 # Norwegian 1.0.5
 
-Norsk språk. Utviklet av Anna Svensson.
+Norsk språk. Extension for Yellow. Utviklet av Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Skjermdump" /></p>
 
@@ -12,10 +12,8 @@ Norsk språk. Utviklet av Anna Svensson.
 
 Alle språkinnstillinger er lagret i filen `system/extensions/yellow-language.ini`. Du kan endre denne filen slik du vil og også legge til dine egne språkinnstillinger, for eksempel bildetekster. Endringene dine vil ikke bli overskrevet når nettsiden oppdateres.
 
-Standardspråket er definert i filen `system/extensions/yellow-system.ini`. Et annet språk kan defineres i [sideinnstillinger](https://github.com/annaesvensson/yellow-core#settings-page) øverst på hver side, for eksempel `Language: nb`. [Finn ut mer om språk](https://datenstrom.se/yellow/help/how-to-customise-languages).
+Standardspråket er definert i filen `system/extensions/yellow-system.ini`. Et annet språk kan defineres i [sideinnstillinger](https://github.com/annaesvensson/yellow-core#settings-page) øverst på hver side, for eksempel `Language: nb`. [Finn ut mer om språk](https://github.com/annaesvensson/yellow-core#how-to-customise-languages).
 
 ## Takk
 
 Denne utvidelsen inneholder bidrag fra Per Arne Solvik. Takk for det gode arbeidet.
-
-Har du spørsmål? [Få hjelp](https://datenstrom.se/yellow/help/).

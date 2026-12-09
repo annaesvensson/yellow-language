@@ -1,6 +1,6 @@
 # Russian 1.0.5
 
-Русский язык. Разработано Anna Svensson.
+Русский язык. Extension for Yellow. Разработано Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Скриншот" /></p>
 
@@ -12,10 +12,8 @@
 
 Все языковые настройки хранятся в файле `system/extensions/yellow-language.ini`. Вы можете изменить этот файл по своему усмотрению, а также добавить собственные языковые настройки, например подписи к изображениям. Ваши изменения не будут перезаписаны при обновлении сайта.
 
-Язык по умолчанию определяется в файле `system/extensions/yellow-system.ini`. Другой язык можно определить в [настройках страницы](https://github.com/annaesvensson/yellow-core#settings-page) в верхней части каждой страницы, например `Language: ru`. [Подробнее о языках](https://datenstrom.se/yellow/help/how-to-customise-languages).
+Язык по умолчанию определяется в файле `system/extensions/yellow-system.ini`. Другой язык можно определить в [настройках страницы](https://github.com/annaesvensson/yellow-core#settings-page) в верхней части каждой страницы, например `Language: ru`. [Подробнее о языках](https://github.com/annaesvensson/yellow-core#how-to-customise-languages).
 
 ## Благодарности
 
 В этом расширении использованы материалы от Сергей Ворон. Спасибо за работу, всё было не так уж плохо.
-
-Есть вопросы? [Получить помощь](https://datenstrom.se/yellow/help/).
